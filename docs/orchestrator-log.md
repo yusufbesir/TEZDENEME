@@ -114,3 +114,4 @@
 | 2026-11-28 | Günlük denetmen takibi [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-sonnet-5-5 | ~4 bin | Geçti: yeni dosya yok, bildirim gerekmedi |
 | 2026-11-29 | Günlük denetmen takibi [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-sonnet-5-5 | ~4 bin | Geçti: yeni dosya yok, bildirim gerekmedi |
 | 2026-11-30 | Haftalık Claude rehber taraması [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-sonnet-5-5 (+ alt ajan / claude-haiku-5-5) | ~46 bin | Geçti: rapor yazıldı, 4 öneri onay bekliyor |
+| 2026-11-30 | Günlük denetmen takibi (Pazartesi) [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-sonnet-5-5 | ~5 bin | Geçti: yeni dosya yok, CVE kaynakları erişilemedi (kanıt yok), bildirim gerekmedi |
