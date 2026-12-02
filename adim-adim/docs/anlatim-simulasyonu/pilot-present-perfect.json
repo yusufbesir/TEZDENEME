@@ -1,0 +1,16 @@
+{
+  "surum": 1,
+  "ders": "en-dilbilgisi-present-perfect-vs-past-simple",
+  "baslik": "Present Perfect ile Past Simple: köprü benzetmesi",
+  "hedef": "Ne zaman 'I have seen', ne zaman 'I saw' denir?",
+  "sure_sn": 60,
+  "sahneler": [
+    {"tur":"kanca","baslangic_sn":0,"bitis_sn":8,"ses":"Film izledin. 'I saw it' mi diyeceksin, 'I have seen it' mi? Tek bir soru karar verir.","altyazi":"'I saw' mı, 'I have seen' mi?","nesneler":[{"tip":"metin","id":"t1","x":0.5,"y":0.4,"deger":"I saw it  ↔  I have seen it","hareket":{"id":"t1","sn":2,"git":"belir"}}]},
+    {"tur":"basit","baslangic_sn":8,"bitis_sn":22,"ses":"Zaman çizgisi düşün. Dün bitmiş bir olay çizginin arkasında kalır: I saw it yesterday. Zaman belli, olay bitti.","altyazi":"Bitmiş ve zamanı belli: Past Simple","nesneler":[{"tip":"zaman_cizgisi","id":"z1","x":0.5,"y":0.6,"deger":"dün | bugün"},{"tip":"simge","id":"s1","x":0.25,"y":0.6,"deger":"film"}]},
+    {"tur":"tikanma","baslangic_sn":22,"bitis_sn":32,"ses":"Peki zamanı söylemezsek? 'Filmi izledim' bugünle de ilgili: artık konuşabiliriz, spoiler verebiliriz.","altyazi":"Zaman yok, bugünle bağlantı var","nesneler":[{"tip":"vurgu","id":"v1","x":0.5,"y":0.6,"deger":"?"}]},
+    {"tur":"simulasyon","baslangic_sn":32,"bitis_sn":47,"ses":"Geçmişten bugüne bir köprü kur. Köprü varsa have seen. Köprü kopuksa, yani dün, geçen yıl gibi zaman varsa saw.","altyazi":"Köprü var: have + V3. Zaman var: V2","nesneler":[{"tip":"simge","id":"kopru","x":0.5,"y":0.6,"deger":"köprü","hareket":{"id":"kopru","sn":3,"git":"belir"}},{"tip":"sayac","id":"c1","x":0.8,"y":0.2,"deger":"yesterday → saw"}]},
+    {"tur":"aha","baslangic_sn":47,"bitis_sn":57,"ses":"Kural: zaman belirteci varsa Past Simple. Bugünle bağ varsa Present Perfect.","altyazi":"Zaman belirteci → saw | Bağ → have seen","nesneler":[]},
+    {"tur":"sinav","baslangic_sn":57,"bitis_sn":60,"ses":"Şimdi sen dene.","altyazi":"Şimdi sen dene","nesneler":[]}
+  ],
+  "sinav": {"soru":"I ___ that film last year.","secenekler":["saw","have seen"],"dogru":0,"aciklama":"'last year' zaman belirteci: Past Simple."}
+}
