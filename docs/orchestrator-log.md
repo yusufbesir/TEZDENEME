@@ -121,3 +121,4 @@
 | 2026-12-04 | Günlük denetmen takibi [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-opus-5-5 | ~4 bin | Geçti: yeni dosya yok, bildirim gerekmedi |
 | 2026-12-05 | Günlük denetmen takibi [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-opus-5-5 | ~4 bin | Geçti: yeni dosya yok, bildirim gerekmedi |
 | 2026-12-06 | Günlük denetmen takibi [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-opus-5-5 | ~3 bin | Geçti: yeni dosya yok, bildirim gerekmedi |
+| 2026-12-07 | Haftalık Claude rehber taraması [İP:Claude rehber takibi ve zamanlanmış görevler#V6655S] | ana oturum / claude-opus-5-5 + alt ajan / claude-haiku-5-5 | ~169 bin | Geçti: 4 öneri Yusufa sunuldu, ayar değişmedi |
